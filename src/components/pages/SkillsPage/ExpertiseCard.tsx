@@ -42,11 +42,11 @@ export const ExpertiseCard: React.FC<ExpertiseCardProps> = ({ expertise, index }
       whileInView="whileInView"
       viewport={{ once: true, margin: '-50px' }}
       transition={{ duration: 0.4, delay: shouldReduceMotion ? 0 : index * 0.08 }}
-      className="group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-[#061a0a]/60 p-6 backdrop-blur-md transition-all duration-300 hover:border-[#0df259]/50 hover:shadow-[0_0_25px_rgba(13,242,89,0.12)] md:p-8"
+      className="group bg-background-secondary/60 hover:border-accent/50 relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-white/10 p-6 backdrop-blur-md transition-all duration-300 hover:shadow-[0_0_25px_rgba(13,242,89,0.12)] md:p-8"
     >
       <div>
         <div className="mb-4 flex items-center justify-between border-b border-white/5 pb-3">
-          <div className="flex items-center gap-2 font-mono text-xs text-[#0df259]">
+          <div className="text-accent flex items-center gap-2 font-mono text-xs">
             <Terminal className="h-3.5 w-3.5" aria-hidden="true" />
             <span>{expertise.id}</span>
           </div>
@@ -55,11 +55,11 @@ export const ExpertiseCard: React.FC<ExpertiseCardProps> = ({ expertise, index }
         <div className="mb-3 flex items-center gap-2.5">
           {TitleIcon && (
             <TitleIcon
-              className="h-5 w-5 shrink-0 text-[#0df259] transition-transform duration-300 group-hover:scale-110 md:h-6 md:w-6"
+              className="text-accent h-5 w-5 shrink-0 transition-transform duration-300 group-hover:scale-110 md:h-6 md:w-6"
               aria-hidden="true"
             />
           )}
-          <h3 className="text-xl font-bold tracking-tight text-white transition-colors group-hover:text-[#0df259] md:text-2xl">
+          <h3 className="group-hover:text-accent text-xl font-bold tracking-tight text-white transition-colors md:text-2xl">
             {expertise.title}
           </h3>
         </div>
@@ -72,7 +72,7 @@ export const ExpertiseCard: React.FC<ExpertiseCardProps> = ({ expertise, index }
           <ul className="space-y-2.5">
             {expertise.outcomes.map((outcome, idx) => (
               <li key={idx} className="flex items-start gap-2.5 text-xs text-gray-200 md:text-sm">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0df259]" aria-hidden="true" />
+                <CheckCircle2 className="text-accent mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
                 <span className="leading-normal">{outcome}</span>
               </li>
             ))}
@@ -90,7 +90,7 @@ export const ExpertiseCard: React.FC<ExpertiseCardProps> = ({ expertise, index }
             return (
               <span
                 key={name}
-                className="flex items-center gap-1.5 rounded-md border border-white/10 bg-[#030f06] px-2 py-1 font-mono text-xs text-gray-300 transition-colors group-hover:border-[#0df259]/30"
+                className="bg-background-primary group-hover:border-accent/30 flex items-center gap-1.5 rounded-md border border-white/10 px-2 py-1 font-mono text-xs text-gray-300 transition-colors"
               >
                 {icon && (
                   <Image
