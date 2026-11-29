@@ -237,10 +237,6 @@ export default function TerminalUI({ isOpen = false }: { isOpen?: boolean }) {
       >
         <div className="text-accent/40 text-xs">Initializing Secure Environment Connection...</div>
         <div>
-          <div className="flex items-center gap-2">
-            <span className="text-accent font-bold">{TERMINAL_PROMPT} $&gt;</span>
-            <span className="text-text-primary">systemctl status profile-core</span>
-          </div>
           <div className="text-accent mt-1 pl-4 text-xs font-semibold">
             ● Stack: Next.js 15 / TypeScript / Tailwind CSS v4
           </div>
