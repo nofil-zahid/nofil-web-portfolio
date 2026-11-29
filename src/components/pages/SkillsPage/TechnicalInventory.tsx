@@ -1,5 +1,5 @@
 import { TECHNICAL_TOOLKIT } from '@/constants/expertise';
-import { TechBadge } from './TechBadge';
+import { TechBadge } from '../../element/TechBadge';
 
 export default function TechnicalInventory() {
   return (

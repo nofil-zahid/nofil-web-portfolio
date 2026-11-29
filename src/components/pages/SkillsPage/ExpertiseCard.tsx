@@ -14,7 +14,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import type { ICapability, TCapabilityIcon } from '@/constants/capabilities';
-import { TechBadge } from './TechBadge';
+import { TechBadge } from '../../element/TechBadge';
 
 const ICON_MAP: Record<TCapabilityIcon, LucideIcon> = {
   layers: Layers,
