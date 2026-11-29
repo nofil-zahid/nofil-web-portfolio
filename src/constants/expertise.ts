@@ -1,34 +1,33 @@
 export interface ISkillItem {
   readonly name: string;
   readonly icon?: string;
-  readonly category: 'production' | 'project';
 }
 
 export const TECHNICAL_TOOLKIT = {
   'Backend & Databases': [
-    { name: 'Node.js', icon: 'nodedotjs', category: 'production' },
-    { name: 'Express.js', icon: 'express', category: 'production' },
-    { name: 'NestJS', icon: 'nestjs', category: 'project' },
-    { name: 'PostgreSQL', icon: 'postgresql', category: 'production' },
-    { name: 'MongoDB', icon: 'mongodb', category: 'production' },
-    { name: 'MySQL', icon: 'mysql', category: 'production' },
+    { name: 'Node.js', icon: 'nodedotjs' },
+    { name: 'Express.js', icon: 'express' },
+    { name: 'NestJS', icon: 'nestjs' },
+    { name: 'PostgreSQL', icon: 'postgresql' },
+    { name: 'MongoDB', icon: 'mongodb' },
+    { name: 'MySQL', icon: 'mysql' },
   ],
   'Frontend Architecture': [
-    { name: 'TypeScript', icon: 'typescript', category: 'production' },
-    { name: 'React', icon: 'react', category: 'production' },
-    { name: 'Next.js', icon: 'nextdotjs', category: 'production' },
-    { name: 'Tailwind CSS', icon: 'tailwindcss', category: 'production' },
-    { name: 'Redux Toolkit', icon: 'redux', category: 'production' },
+    { name: 'TypeScript', icon: 'typescript' },
+    { name: 'React', icon: 'react' },
+    { name: 'Next.js', icon: 'nextdotjs' },
+    { name: 'Tailwind CSS', icon: 'tailwindcss' },
+    { name: 'Redux Toolkit', icon: 'redux' },
   ],
   'Cloud, DevOps & Automation': [
-    { name: 'Linux', icon: 'linux', category: 'production' },
-    { name: 'Docker', icon: 'docker', category: 'production' },
-    { name: 'Docker Compose', icon: 'docker', category: 'production' },
-    { name: 'GitHub Actions', icon: 'githubactions', category: 'production' },
-    { name: 'Kubernetes', icon: 'kubernetes', category: 'project' },
-    { name: 'Helm', icon: 'helm', category: 'project' },
-    { name: 'ArgoCD', icon: 'argo', category: 'project' },
-    { name: 'Terraform', icon: 'terraform', category: 'project' },
+    { name: 'Linux', icon: 'linux' },
+    { name: 'Docker', icon: 'docker' },
+    { name: 'Docker Compose', icon: 'docker' },
+    { name: 'GitHub Actions', icon: 'githubactions' },
+    { name: 'Kubernetes', icon: 'kubernetes' },
+    { name: 'Helm', icon: 'helm' },
+    { name: 'ArgoCD', icon: 'argo' },
+    { name: 'Terraform', icon: 'terraform' },
   ],
 } as const;
 
