@@ -1,4 +1,5 @@
 import { ReactNode } from 'react';
+import type { LucideIcon } from 'lucide-react';
 import { ExperienceItem } from './model';
 import { ToastPosition, TypeOptions } from 'react-toastify';
 
@@ -27,10 +28,16 @@ export interface SectionHeaderProps {
   className?: string;
 }
 
+export interface ProjectTechnology {
+  name: string;
+  slug?: string;
+  fallbackIcon?: LucideIcon;
+}
+
 export interface ProjectCardProps {
   title: string;
   description: string;
-  technologies: string[];
+  technologies: ProjectTechnology[];
   repoUrl?: string;
   liveUrl?: string;
   screenshotUrl?: string;

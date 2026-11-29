@@ -1,6 +1,7 @@
 import { experiences } from '@/constants/experiences-data';
 import { formatDate } from '@/utils/date';
 import { ExperienceItem } from '@/types/model';
+import { ProjectCardProps } from '@/types/components';
 
 // ─────────────────────────────────────────────
 // Central Profile Constants
@@ -112,12 +113,10 @@ export const generateContactTxt = (): string =>
     `Twitter: ${CONTACT.social.twitter}`,
   ].join('\n');
 
-export const generateProjectsTxt = (
-  projects: { title: string; description: string; technologies: string[] }[],
-): string =>
+export const generateProjectsTxt = (projects: ProjectCardProps[]): string =>
   [
     '[SYSTEM PROJECTS]',
-    ...projects.map((p) => `• ${p.title}\n  ${p.description}\n  Tech: ${p.technologies.join(', ')}`),
+    ...projects.map((p) => `• ${p.title}\n  ${p.description}\n  Tech: ${p.technologies.map((t) => t.name).join(', ')}`),
   ].join('\n\n');
 
 export const generateExperienceTxt = (items: ExperienceItem[] = experiences): string => {
