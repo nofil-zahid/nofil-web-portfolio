@@ -14,11 +14,11 @@
 
 ## Technical Capabilities
 
-- [Scalable SaaS & System Architecture](https://nofil-web-portfolio.vercel.app/expertise): Multi-tenant architectures, tenant-aware routing, PostgreSQL multi-schema isolation, and subscription billing.
-- [Backend Systems & Business Automation](https://nofil-web-portfolio.vercel.app/expertise): Business-driven REST APIs, institutional workflow automation (HRM, clearance, reporting), and transactional integrity.
-- [DevOps & Delivery Automation](https://nofil-web-portfolio.vercel.app/expertise): Containerization, GitHub Actions CI/CD pipelines, branch deployments, and automated release workflows.
-- [End-to-End Product Engineering](https://nofil-web-portfolio.vercel.app/expertise): Full application lifecycle development with TypeScript, React, Next.js, Tailwind CSS, and state management.
-- [Cloud Infrastructure & Reliability](https://nofil-web-portfolio.vercel.app/expertise): Kubernetes orchestration, Helm packaging, GitOps with ArgoCD, Terraform IaC, and Prometheus/Grafana observability.
+- [SaaS Architecture](https://nofil-web-portfolio.vercel.app/expertise): Multi-tenant and microservices architecture, tenant-aware routing, PostgreSQL data separation, and subscription billing.
+- [Backend & Automation](https://nofil-web-portfolio.vercel.app/expertise): REST API design, microservice communication, business workflow automation, and third-party integrations.
+- [DevOps & CI/CD](https://nofil-web-portfolio.vercel.app/expertise): Containerized development and deployment, automated CI/CD pipelines, branch-based workflows, and Linux server management.
+- [Full-Stack Engineering](https://nofil-web-portfolio.vercel.app/expertise): Responsive UI design, frontend state management, asynchronous API integration, and maintainable component architectures.
+- [Infrastructure & Observability](https://nofil-web-portfolio.vercel.app/expertise): Infrastructure as Code (Terraform), Kubernetes orchestration, GitOps (ArgoCD), and Prometheus/Grafana monitoring.
 
 ## Featured Projects
 
