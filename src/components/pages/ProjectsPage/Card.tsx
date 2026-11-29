@@ -19,6 +19,7 @@ import Tooltip from '@/components/core/Tooltip';
 import { ProjectCardProps } from '@/types/components';
 import { useBooleanToggle } from '@/hooks/core/use-boolean-toggle';
 import { cn } from '@/styles/tailwind-utils';
+import { TechBadge } from '@/components/element/TechBadge';
 
 const TYPE_ICONS: Record<NonNullable<ProjectCardProps['type']>, LucideIcon> = {
   web: Globe,
@@ -37,12 +38,9 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
   repoUrl = '',
   liveUrl = '',
   maxDescriptionLines = 3,
-  maxTechTags = 4,
   type,
 }) => {
   const { state: isLoaded, enable: setLoaded } = useBooleanToggle(false);
-  const displayedTech = technologies.slice(0, maxTechTags);
-  const extraTechCount = technologies.length - maxTechTags;
   const TypeIcon = (type && TYPE_ICONS[type]) || Code;
 
   return (
@@ -187,20 +185,9 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
         </p>
 
         <div className="border-border-glow/30 mt-auto flex flex-wrap gap-1.5 border-t pt-3">
-          {displayedTech.map((tag, index) => (
-            <motion.span
-              key={index}
-              whileHover={{ scale: 1.05, y: -1 }}
-              className="border-border-glow/40 bg-background-primary/50 text-text-secondary hover:text-accent hover:border-accent/40 rounded-md border px-2.5 py-1 font-mono text-xs tracking-wider transition-all duration-200"
-            >
-              {tag}
-            </motion.span>
+          {technologies.map((tech) => (
+            <TechBadge key={tech.name} name={tech.name} slug={tech.slug} fallbackIcon={tech.fallbackIcon} />
           ))}
-          {extraTechCount > 0 && (
-            <span className="border-border-glow/40 bg-background-primary/30 text-text-secondary/70 rounded-md border px-2 py-1 font-mono text-xs tracking-wider">
-              +{extraTechCount}
-            </span>
-          )}
         </div>
       </div>
     </motion.div>

@@ -15,24 +15,27 @@ export interface ICapability {
   id: string;
   title: string;
   icon?: TCapabilityIcon;
-  problemStatement: string;
-  outcomes: readonly string[];
-  techStack: readonly ICapabilityTech[];
+  description: string;
+  details: readonly string[];
+  techStack: readonly {
+    name: string;
+    icon: string;
+  }[];
   learningNote?: string;
 }
 
 export const CAPABILITIES: readonly ICapability[] = [
   {
     id: '01',
-    title: 'Scalable SaaS & System Architecture',
+    title: 'SaaS Architecture',
     icon: 'layers',
-    problemStatement:
-      'I help businesses turn complex product requirements into scalable platforms. From handling multiple clients within a single application to keeping their data secure and operations independent, I focus on building architectures that grow without becoming difficult to manage.',
-    outcomes: [
-      'Multi-tenant SaaS architectures with isolated client data and business operations',
-      'Tenant-aware routing, middleware, and database management',
-      'Integrated subscription billing and multi-party payment workflows',
-      'Architecture decisions that balance scalability, security, and infrastructure costs',
+    description: 'Designing scalable, multi-tenant and distributed applications.',
+    details: [
+      'Multi-tenant and microservices architecture',
+      'Tenant isolation and tenant-aware routing',
+      'Database architecture and data separation',
+      'Subscription billing and payment integrations',
+      'Scalable application design',
     ],
     techStack: [
       { name: 'Next.js', icon: 'nextdotjs' },
@@ -43,15 +46,15 @@ export const CAPABILITIES: readonly ICapability[] = [
   },
   {
     id: '02',
-    title: 'Backend Systems & Business Automation',
+    title: 'Backend & Automation',
     icon: 'workflow',
-    problemStatement:
-      'I turn business processes into reliable software systems. Whether it involves managing institutional operations, automating administrative workflows, or connecting multiple services, I focus on reducing manual effort and making everyday operations more efficient.',
-    outcomes: [
-      'Business-driven REST APIs and maintainable backend architectures',
-      'Automated institutional workflows, including HRM, clearance processing, and reporting',
-      'Third-party integrations, webhooks, and cross-platform communication',
-      'Reliable data processing, validation, and transactional database operations',
+    description: 'Building backend services, APIs and automated workflows.',
+    details: [
+      'REST API design and backend architecture',
+      'Microservice communication and service integration',
+      'Business logic and workflow automation',
+      'Third-party integrations and webhooks',
+      'Data validation and transactional operations',
     ],
     techStack: [
       { name: 'Node.js', icon: 'nodedotjs' },
@@ -63,35 +66,33 @@ export const CAPABILITIES: readonly ICapability[] = [
   },
   {
     id: '03',
-    title: 'DevOps & Delivery Automation',
+    title: 'DevOps & CI/CD',
     icon: 'gitBranch',
-    problemStatement:
-      'I streamline software delivery through containerization, CI/CD pipelines, and automated release workflows. My focus is on making development environments consistent, deployments repeatable, and software releases more reliable.',
-    outcomes: [
-      'Reproducible development and deployment environments using containerization',
-      'Automated CI/CD pipelines for code quality, validation, and application builds',
-      'Branch-based deployment strategies and automated release workflows',
-      'Version-controlled infrastructure configuration and deployment automation',
+    description: 'Automating software delivery and deployment workflows.',
+    details: [
+      'Containerized development and deployment',
+      'CI/CD pipelines and automated builds',
+      'Branch-based deployment workflows',
+      'Linux server configuration and management',
     ],
     techStack: [
       { name: 'Docker', icon: 'docker' },
-      { name: 'GitHub Actions', icon: 'githubactions' },
       { name: 'Docker Compose', icon: 'docker' },
+      { name: 'GitHub Actions', icon: 'githubactions' },
       { name: 'Linux', icon: 'linux' },
       { name: 'Vercel', icon: 'vercel' },
     ],
   },
   {
     id: '04',
-    title: 'End-to-End Product Engineering',
+    title: 'Full-Stack Engineering',
     icon: 'appWindow',
-    problemStatement:
-      'I work across the entire application lifecycle, turning ideas and business requirements into functional, user-friendly software. My focus goes beyond making interfaces look good; I care about how the frontend, backend, and data layers work together as one maintainable product.',
-    outcomes: [
-      'Full-stack application development from requirements to production',
-      'Responsive, accessible interfaces built around real user needs',
-      'Efficient application state management and asynchronous data handling',
-      'Reusable components and maintainable architectures that support product evolution',
+    description: 'Developing products from interface to backend.',
+    details: [
+      'Responsive and accessible user interfaces',
+      'Frontend state and data management',
+      'API integration and asynchronous workflows',
+      'Reusable components and maintainable code',
     ],
     techStack: [
       { name: 'TypeScript', icon: 'typescript' },
@@ -103,15 +104,14 @@ export const CAPABILITIES: readonly ICapability[] = [
   },
   {
     id: '05',
-    title: 'Cloud Infrastructure & Reliability',
+    title: 'Infrastructure & Observability',
     icon: 'activity',
-    problemStatement:
-      'I approach deployment and infrastructure with reliability, resource efficiency, and maintainability in mind. My focus is on understanding how applications run in production, managing deployment environments, and building infrastructure that can evolve with application demands.',
-    outcomes: [
-      'Containerized application environments and service orchestration',
-      'Infrastructure as Code for repeatable and consistent environments',
-      'Deployment health checks, monitoring, and centralized logging',
-      'Resource planning and infrastructure optimization for varying workloads',
+    description: 'Managing infrastructure, reliability, and system visibility.',
+    details: [
+      'Infrastructure as Code',
+      'Container orchestration',
+      'Monitoring and logging',
+      'GitOps and infrastructure management',
     ],
     techStack: [
       { name: 'Kubernetes', icon: 'kubernetes' },

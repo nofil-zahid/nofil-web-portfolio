@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
   return {
     title,
     description,
-    keywords: ['Projects', project.title, project.type || '', ...project.technologies],
+    keywords: ['Projects', project.title, project.type || '', ...project.technologies.map((t) => t.name)],
     alternates: {
       canonical: url,
     },

@@ -98,7 +98,7 @@ const ContactCard = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Open ${link.name} profile`}
-                    className="group flex min-h-[30px] items-center rounded px-1 font-mono transition-all focus-visible:ring-2 focus-visible:ring-[#00FF66] focus-visible:outline-none md:min-h-[44px]"
+                    className="group flex min-h-7.5 items-center rounded px-1 font-mono transition-all focus-visible:ring-2 focus-visible:ring-[#00FF66] focus-visible:outline-none md:min-h-11"
                   >
                     <span className="text-accent -translate-x-1 text-[0.8em] opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100">
                       [

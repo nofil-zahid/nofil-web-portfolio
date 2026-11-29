@@ -20,7 +20,7 @@ export default async function Image({ params }: Props) {
   const description =
     project?.description || 'Explore scalable full-stack and cloud architectures crafted by Nofil Zahid.';
   const type = project?.type?.toUpperCase() || 'SYSTEM';
-  const technologies = project?.technologies?.slice(0, 5) || ['Full Stack', 'DevOps', 'Next.js'];
+  const technologies = project?.technologies?.slice(0, 5).map((t) => t.name) || ['Full Stack', 'DevOps', 'Next.js'];
 
   return new ImageResponse(
     <div
