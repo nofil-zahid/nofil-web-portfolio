@@ -19,7 +19,6 @@ export const TECHNICAL_TOOLKIT = {
     { name: 'Next.js', icon: 'nextdotjs', category: 'production' },
     { name: 'Tailwind CSS', icon: 'tailwindcss', category: 'production' },
     { name: 'Redux Toolkit', icon: 'redux', category: 'production' },
-    { name: 'Framer Motion', icon: 'framer', category: 'production' },
   ],
   'Cloud, DevOps & Automation': [
     { name: 'Linux', icon: 'linux', category: 'production' },
