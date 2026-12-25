@@ -2,6 +2,7 @@
 import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { TooltipProps } from '@/types/components';
+import { cn } from '@/styles/tailwind-utils';
 
 const Tooltip: React.FC<TooltipProps> = ({ content, children, position = 'top', delay = 200 }) => {
   const [isVisible, setIsVisible] = useState(false);
@@ -40,7 +41,10 @@ const Tooltip: React.FC<TooltipProps> = ({ content, children, position = 'top', 
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.85 }}
             transition={{ duration: 0.2 }}
-            className={`bg-background-primary text-text-secondary absolute z-50 rounded-md px-3 py-1 text-sm whitespace-nowrap shadow-lg ${positionClasses[position]} `}
+            className={cn(
+              'bg-background-primary text-text-secondary absolute z-50 rounded-md px-3 py-1 text-sm whitespace-nowrap shadow-lg',
+              positionClasses[position],
+            )}
           >
             {content}
           </motion.div>

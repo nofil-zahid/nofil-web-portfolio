@@ -1,4 +1,5 @@
 import SectionHeaderSkeleton from '@/components/shared/SectionHeaderSkeleton';
+import { cn } from '@/styles/tailwind-utils';
 
 export default function ExperienceLoading() {
   return (
@@ -30,9 +31,10 @@ export default function ExperienceLoading() {
 
               {/* --- Experience Card Skeleton (Alternating Even/Odd) --- */}
               <div
-                className={`w-full pl-[clamp(3rem,6vw,4rem)] md:w-[calc(50%-clamp(2rem,6vw,4rem))] md:pl-0 ${
-                  isEven ? 'md:mr-auto' : 'md:ml-auto'
-                }`}
+                className={cn(
+                  'w-full pl-[clamp(3rem,6vw,4rem)] md:w-[calc(50%-clamp(2rem,6vw,4rem))] md:pl-0',
+                  isEven ? 'md:mr-auto' : 'md:ml-auto',
+                )}
               >
                 <div className="bg-background-secondary/80 w-full rounded-[clamp(1rem,2vw,1.5rem)] border border-[#2a3c30] p-[clamp(1.2rem,3vw,2rem)]">
                   {/* Header Skeleton */}

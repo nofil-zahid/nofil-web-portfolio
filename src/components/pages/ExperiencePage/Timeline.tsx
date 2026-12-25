@@ -5,6 +5,7 @@ import { motion, useScroll, useSpring, useMotionValueEvent } from 'framer-motion
 import { Briefcase } from 'lucide-react';
 import ExperienceCard from './Card';
 import { TimelineProps } from '@/types/components';
+import { cn } from '@/styles/tailwind-utils';
 
 const Timeline: React.FC<TimelineProps> = ({ items }) => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -125,11 +126,12 @@ const Timeline: React.FC<TimelineProps> = ({ items }) => {
                 ref={(el) => {
                   nodeRefs.current[index] = el;
                 }}
-                className={`bg-background-primary absolute left-[calc(1.5rem)] z-10 flex h-[clamp(32px,4vw,40px)] w-[clamp(32px,4vw,40px)] -translate-x-1/2 items-center justify-center rounded-lg border transition-all duration-300 md:left-1/2 ${
+                className={cn(
+                  'bg-background-primary absolute left-[calc(1.5rem)] z-10 flex h-[clamp(32px,4vw,40px)] w-[clamp(32px,4vw,40px)] -translate-x-1/2 items-center justify-center rounded-lg border transition-all duration-300 md:left-1/2',
                   isReached
                     ? 'border-accent text-accent shadow-[0_0_15px_rgba(13,242,89,0.3)]'
-                    : 'border-border-glow text-text-secondary'
-                }`}
+                    : 'border-border-glow text-text-secondary',
+                )}
               >
                 {/* Corner Bracket Details */}
                 <span className="border-accent/70 absolute top-0.5 left-0.5 h-1 w-1 border-t border-l" />
@@ -137,15 +139,16 @@ const Timeline: React.FC<TimelineProps> = ({ items }) => {
 
                 <NodeIcon
                   size={16}
-                  className={`transition-opacity duration-200 ${isCurrentlyTraveling ? 'opacity-0' : 'opacity-100'}`}
+                  className={cn('transition-opacity duration-200', isCurrentlyTraveling ? 'opacity-0' : 'opacity-100')}
                 />
               </div>
 
               {/* Experience Card */}
               <div
-                className={`w-full pl-[clamp(3rem,6vw,4rem)] md:w-[calc(50%-clamp(2rem,6vw,4rem))] md:pl-0 ${
-                  isEven ? 'md:mr-auto' : 'md:ml-auto'
-                }`}
+                className={cn(
+                  'w-full pl-[clamp(3rem,6vw,4rem)] md:w-[calc(50%-clamp(2rem,6vw,4rem))] md:pl-0',
+                  isEven ? 'md:mr-auto' : 'md:ml-auto',
+                )}
               >
                 <motion.div
                   initial={{ opacity: 0, x: isEven ? -24 : 24 }}

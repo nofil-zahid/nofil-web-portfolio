@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { RefreshCw } from 'lucide-react';
 import { ABOUT } from '@/constants/profile';
+import { cn } from '@/styles/tailwind-utils';
 
 export default function RandomQuote() {
   const [quoteIndex, setQuoteIndex] = useState(0);
@@ -44,7 +45,10 @@ export default function RandomQuote() {
           <span>SHUFFLE</span>
           <RefreshCw
             size={12}
-            className={`transition-transform duration-500 ${isRotating ? 'text-accent rotate-180' : 'group-hover/btn:rotate-90'}`}
+            className={cn(
+              'transition-transform duration-500',
+              isRotating ? 'text-accent rotate-180' : 'group-hover/btn:rotate-90',
+            )}
           />
         </button>
       </div>

@@ -1,6 +1,7 @@
 'use client';
 import React, { useRef, useEffect, useCallback, useState } from 'react';
 import { motion, useSpring } from 'framer-motion';
+import { cn } from '@/styles/tailwind-utils';
 
 interface CyberCursorProps {
   rippleColor?: string;
@@ -224,9 +225,10 @@ const CyberCursor: React.FC<CyberCursorProps> = ({
             transition={{ type: 'spring', ...springConfig }}
           >
             <div
-              className={`absolute inset-0 border-2 transition-colors duration-200 ${
-                isHovering ? 'border-accent shadow-[0_0_15px_var(--accent)]' : 'border-accent/60'
-              }`}
+              className={cn(
+                'absolute inset-0 border-2 transition-colors duration-200',
+                isHovering ? 'border-accent shadow-[0_0_15px_var(--accent)]' : 'border-accent/60',
+              )}
             >
               <span className="border-accent absolute -top-1.5 -left-1.5 h-3 w-3 border-t-4 border-l-4" />
               <span className="border-accent absolute -top-1.5 -right-1.5 h-3 w-3 border-t-4 border-r-4" />
