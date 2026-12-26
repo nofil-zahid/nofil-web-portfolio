@@ -162,6 +162,28 @@ textarea:-webkit-autofill:active {
   pointer-events: none;
 }
 
+.breadcrumb-links {
+  opacity: 0;
+  animation: breadcrumb-show 0.12s linear 0.35s forwards;
+}
+
+.breadcrumb-bars {
+  animation: breadcrumb-hide 0.12s linear 0.35s forwards;
+}
+
+@keyframes breadcrumb-show {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes breadcrumb-hide {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
 @layer utilities {
   .text-hero {
     font-size: 72px;
